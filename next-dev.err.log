@@ -1,0 +1,22 @@
+node:fs:441
+    return binding.readFileUtf8(path, stringToFlags(options.flag));
+                   ^
+
+Error: EPERM: operation not permitted, open 'C:\Users\Wailer\Downloads\final\node_modules\.pnpm\next@16.2.4_react-dom@19.2.4_react@19.2.4__react@19.2.4\node_modules\next\dist\bin\next'
+    at Object.readFileSync (node:fs:441:20)
+    at defaultLoadImpl (node:internal/modules/cjs/loader:1105:17)
+    at loadSource (node:internal/modules/cjs/loader:1733:20)
+    at Object..js (node:internal/modules/cjs/loader:1832:44)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Function.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:171:5)
+    at node:internal/main/run_main_module:36:49 {
+  errno: -4048,
+  code: 'EPERM',
+  syscall: 'open',
+  path: 'C:\\Users\\Wailer\\Downloads\\final\\node_modules\\.pnpm\\next@16.2.4_react-dom@19.2.4_react@19.2.4__react@19.2.4\\node_modules\\next\\dist\\bin\\next'
+}
+
+Node.js v22.19.0
